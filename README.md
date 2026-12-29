@@ -4,16 +4,20 @@
 
 ## Model Card
 
-I am a Research Scientist affiliated with [GEAR](https://research.nvidia.com/labs/gear/) at [NVIDIA Research](https://www.nvidia.com/en-us/research/), working with [Yuke Zhu](https://yukezhu.me/) and [Jim Fan](https://jimfan.me/). I am currently scaling foundation models for robots. I earned my PhD from [HKUST](https://hkust.edu.hk/). Previously, I was fortunate to work at [OpenDriveLab](https://opendrivelab.com/).
+I am a Research Scientist affiliated with [GEAR](https://research.nvidia.com/labs/gear/) at [NVIDIA Research](https://www.nvidia.com/en-us/research/), working with [Yuke Zhu](https://yukezhu.me/) and [Jim Fan](https://jimfan.me/).
+
+I build world simulators that enable robots to learn from experience. I am particularly interested in how we can scale robot learning by turning tokens and compute into diverse training environments and demonstrations through coding agents.
+
+I earned my PhD from [HKUST](https://hkust.edu.hk/). Previously, I was fortunate to work at [OpenDriveLab](https://opendrivelab.com/).
 
 ## Latent Representation
 
 I was born in the last year of the 20th century (May 17th, 2000). I hope to live until the 22nd century so that my life would span three centuries. The Chinese meanings of each word in my name (高深远) are "High", "Deep", "Far", respectively.
 
-## Region of Interests
+## Regions of Interest
 
-- Video World Models for General-Purpose Robots
-- Self-Improvement by Scaling Data and Compute
+- Hybrid Simulation for General-Purpose Robots
+- Agentic Self-Improvement by Scaling Tokens and Compute
 
 ## Selected Checkpoints
 
@@ -49,12 +53,14 @@ Please find my up-to-date [[Resume]](https://github.com/Little-Podi/Little-Podi/
 ## Services
 
 - Workshop Organizer
-  - CVPR 2025 Workshop on Scalable Robot Learning Systems
   - NeurIPS 2025 Workshop on Embodied World Models for Decision Making
+  - CVPR 2026 Workshop on Scalable Robot Learning Systems
+  - IROS 2026 Workshop on Building Scalable Infrastructure for Robot Learning
+  - CVPR 2027 Workshop on Scalable Robot Learning Systems
 - Conference Reviewer
-  - ICLR, ICML, NeurIPS, RSS, SIGGRAPH, CVPR, ICCV, ECCV, WACV, AAAI, AISTATS, BMVC, ICPR
+  - ICLR, ICML, NeurIPS, RSS, SIGGRAPH, CVPR, ICCV, ECCV, WACV, AAAI, IROS, AISTATS, BMVC, ICPR
 - Journal Reviewer
-  - CSUR, TMLR, RAL, TPAMI, TMM, TCSVT, TASE, IMAVIS, PR, ASOC
+  - CSUR, TMLR, RAL, TPAMI, TMM, TCSVT, TASE, IJRR, IMAVIS, PR, ASOC, SCIS
 - Teaching
   - COMP 5214: Advanced Deep Learning Architectures (graduate/undergraduate)
   - ELEC 3100: Signal Processing and Communications (undergraduate)
